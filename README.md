@@ -54,7 +54,7 @@ Una lista con empresas para trabajar como desarrollador de software en Colombia.
 1. [Globant / Bellatrix](https://www.globant.com/careers) (Bogotá, Medellín, Cali, Barranquilla)
    [**reviews**](https://www.glassdoor.com/Reviews/Globant-Reviews-E150678.htm) | [**opiniones**](https://github.com/suarezafelipe/awesome-jobs-colombia/wiki/Globant) | [**company info**](https://www.crunchbase.com/organization/globant)
 1. [Gml Software](https://www.gmlsoftware.com/trabaje-nostros/) (Bogotá) [**reviews**](https://www.glassdoor.com/Reviews/GML-Software-Reviews-E2906216.htm)
-1. [Gorilla Logic](https://gorillalogic.secure.force.com/Careers) (Medellín, Remoto) [**reviews**](https://www.glassdoor.com/Reviews/Gorilla-Logic-Reviews-E484381.htm) | [**company info**](https://www.crunchbase.com/organization/gorilla-logic)
+1. [Gorilla Logic](https://gorillalogic.com/careers) (Medellín, Remoto) [**reviews**](https://www.glassdoor.com/Reviews/Gorilla-Logic-Reviews-E484381.htm) | [**company info**](https://www.crunchbase.com/organization/gorilla-logic)
 1. [Grupo CINTE](https://grupocinte.com/vacantes/) (Bogotá, Medellín) [**reviews**](https://www.glassdoor.com/Reviews/CINTE-Group-Reviews-E811244.htm)
 1. [Grupo CMC](https://www.grupocmc.co/trabaja-con-nosotros/) (Bogotá) [**reviews**](https://www.glassdoor.com/Reviews/Grupo-CMC-Reviews-E822259.htm)
 1. [Hexacta](https://careers.hexacta.com/busquedas/) (Bogotá) [**reviews**](https://www.glassdoor.com/Reviews/Hexacta-Reviews-E329105.htm)
